@@ -1,8 +1,3 @@
-# **Project Proposal Outline**  
-*(This is the PPT version)*
-
----
-
 ### **I. Introduction**
 
 **Project Title:**  
