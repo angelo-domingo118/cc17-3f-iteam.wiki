@@ -1,0 +1,77 @@
+Project Proposal Outline
+
+I. Introduction
+Project Title:
+AI-Powered Educational Tool for High School and College Students
+Chosen UN SDG:
+UN SDG 4: Quality Education – Ensure inclusive and equitable quality education and promote lifelong learning opportunities for all.
+Problem Statement:
+Access to quality education in underserved regions, such as the Philippines, is significantly limited due to overcrowded classrooms, undertrained teachers, and insufficient learning materials. Current solutions are often expensive and inaccessible to students who need them most. Our app addresses this issue by using free AI tools to generate personalized study materials, empowering students to study more effectively and efficiently, regardless of their background or resources.
+________________________________________
+II. Target Users and Scope
+Target Users:
+•	Primary Users: High school and college students from underserved regions, especially those with limited access to educational resources.
+•	Persona 1: Maria, a high school student in a rural area, struggles with access to study resources and needs help organizing study materials.
+•	Persona 2: John, a college student studying engineering, uses the app to create flashcards and quizzes for review during his commute.
+Application Scope:
+The app is a lightweight Android app focused on core functionalities—quiz generation, study notes, and flashcards creation—designed for students needing additional learning support. The focus will be on delivering a functional and user-friendly tool within a realistic development timeframe.
+________________________________________
+III. Idea / Concept (SMART Guideline)
+Specific Goal:
+The app will help students in underserved areas access personalized study materials, reducing learning disparities caused by a lack of resources.
+Measurable Outcomes:
+•	Benchmark 1: Track average time spent per user session to gauge engagement.
+•	Benchmark 2: Monitor the number of AI-generated study aids (quizzes, notes, flashcards) created weekly.
+•	Benchmark 3: Collect user feedback on improved academic performance and content retention.
+Achievable Objective:
+Given the reliance on free, scalable APIs (Groq and Gemini) and using Android as the platform, the development team can realistically achieve the core features (quiz generation, study notes, and flashcards) within the proposed timeline using free tools and libraries.
+Relevance to SDG 4:
+This app aligns with SDG 4 by making quality, personalized education accessible to students in regions where resources are scarce. It addresses educational inequalities by giving students tools that help them study more effectively, even without access to expensive tutors or materials.
+________________________________________
+IV. Features (User Story Format) - Modified Version
+•	Feature 1 (User Registration):
+As a user, I should be able to register using my personal information to create a personalized account for securely accessing my study materials across devices.
+•	Feature 2 (User Login):
+As a user, I should be able to log in with my username and password to access all previously generated study materials, quizzes, and flashcards.
+•	Feature 3 (Quiz Generation):
+As a user, I should be able to generate multiple types of quizzes, including multiple-choice, true/false, and fill-in-the-blank questions, from uploaded course materials. I should also be able to customize the difficulty level on a scale of 1-10.
+•	Feature 4 (Study Notes Generation):
+As a user, I should be able to upload course materials (text, PDFs, or images) and receive concise, structured study notes. Additionally, I should be able to convert these notes into simple mind maps for visual learners.
+•	Feature 5 (Flashcard Creation):
+As a user, I should be able to generate flashcards from my uploaded content, using a swipe-based interface to navigate through them. The app should apply a spaced repetition algorithm to optimize the review of flashcards over time.
+•	Feature 6 (Content Input Methods):
+As a user, I should be able to upload content using various input methods such as text input, PDF and image uploads (with Optical Character Recognition for text extraction), and voice recording with speech-to-text conversion.
+•	Feature 7 (Organizational Structure):
+As a user, I should be able to organize my study materials into Notebooks for different subjects, with sections and pages within those notebooks. I should also be able to tag my materials for easy cross-referencing and retrieval.
+•	Feature 8 (Progress Tracking):
+As a user, I should be able to track my study progress visually with progress bars for each subject. The app should also show weekly study time statistics and award achievement badges for reaching study goals.
+•	Feature 9 (Offline Mode):
+As a user, I should be able to download essential study materials for offline access. The app should sync my progress when I reconnect to the internet and allow me to continue quizzes and flashcards in offline mode.
+________________________________________
+V. Competitive Analysis
+Existing Solutions:
+•	Quizlet and Chegg provide robust study aids but often require subscriptions.
+•	Our solution, in contrast, is free and built with accessibility in mind. By using Groq and Gemini APIs, students receive AI-powered personalized content without paying for premium services.
+Unique Selling Proposition:
+•	Free API Usage: The app uses free, high-quality APIs, which keeps development and usage costs low.
+•	AI-Powered Study Aids: The app creates tailored study materials without needing advanced machine learning or NLP systems.
+•	Accessibility for All: Students from underserved communities, often left behind by paid tools, can use this app to improve their education without financial barriers.
+________________________________________
+VII. Timeline & Milestones
+•	Week 1:
+o	Set up Android Studio.
+o	Design the app's basic UI.
+o	Conduct user interviews and validate features through surveys.
+•	Week 2:
+o	Implement user registration, login, and basic CRUD functionality.
+o	Build out quiz generation based on Groq and Gemini APIs.
+•	Week 3:
+o	Add study notes generation and flashcard functionality.
+o	Enable offline capabilities for flashcards and notes.
+•	Week 4:
+o	Test the app with beta users.
+o	Gather feedback, fix bugs, and finalize the app for deployment.
+________________________________________
+VIII. Conclusion and Impact Statement
+By leveraging cutting-edge AI technology, our app has the potential to bridge the educational gap in underserved regions. Offering free, AI-generated study materials, it democratizes access to personalized learning aids. This tool not only enhances individual academic performance but contributes to the global mission of SDG 4: ensuring inclusive, equitable, and quality education for all. The AI-powered tool will empower students, making learning more accessible, personalized, and effective, regardless of their geographic or socioeconomic background.
+________________________________________
