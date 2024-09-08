@@ -1,7 +1,5 @@
-# **NoteWise: Smart Study Tools with AI Quizzes and Flashcards**  
-*([This is the PPT version](https://www.canva.com/design/DAGQLGAc68k/aXnbq5uw-SDO1pgb4jdwRQ/edit?utm_content=DAGQLGAc68k&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton))*
 
----
+*([This is the PPT version](https://www.canva.com/design/DAGQLGAc68k/aXnbq5uw-SDO1pgb4jdwRQ/edit?utm_content=DAGQLGAc68k&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton))*
 
 ### **I. Introduction**
 
