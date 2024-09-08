@@ -1,4 +1,4 @@
-# **Project Proposal Outline**  
+# **NoteWise: Smart Study Tools with AI Quizzes and Flashcards**  
 *(This is the PPT version)*
 
 ---
