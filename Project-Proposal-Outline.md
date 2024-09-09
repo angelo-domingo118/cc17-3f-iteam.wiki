@@ -41,9 +41,7 @@
 > The app will help students in underserved areas access personalized study materials, reducing learning disparities caused by a lack of resources.
 
 ### 📊 Measurable Outcomes
-1. **Benchmark 1:** Track average time spent per user session to gauge engagement.
-2. **Benchmark 2:** Monitor the number of AI-generated study aids (quizzes, notes, flashcards) created weekly.
-3. **Benchmark 3:** Collect user feedback on improved academic performance and content retention.
+> Students will show a significant improvement in standardized test scores, achieve higher grades, and demonstrate increased engagement and motivation in their studies compared to pre-app usage
 
 ### ✅ Achievable Objective
 > Given the reliance on free, scalable APIs (Groq and Gemini) and using Android as the platform, the development team can realistically achieve the core features (quiz generation, study notes, and flashcards) within the proposed timeline using free tools and libraries.
